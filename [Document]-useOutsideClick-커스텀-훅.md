@@ -27,9 +27,7 @@ function useOutsideClick(ref, handler) {
 }
 
 export default useOutsideClick;
-
 ```
-
 
 ## 사용 방법
 1. 컴포넌트에서 useOutsideClick 훅 임포트
@@ -53,4 +51,5 @@ function MyComponent() {
 }
 
 export default MyComponent;
-``
+```
+
